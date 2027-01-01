@@ -3,7 +3,7 @@
 
 #include<lpc21xx.H>
 #include"uart0_header.h"
-#include"enti0_header.h"
+#include"enti0_interrupt_header.h"
 #define LED (1<<17)
 #define FAN  (1<<18)
 //#define  sw  ((IOPIN0>>14)&1)
